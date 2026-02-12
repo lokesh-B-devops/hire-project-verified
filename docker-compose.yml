@@ -1,0 +1,14 @@
+services:
+  verifiedhire:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - "./backend/verifiedhire.db:/app/backend/verifiedhire.db"
+    env_file:
+      - "./backend/.env"
+    restart: always
+
+# Persistence for the SQLite database
+volumes:
+  db_data:

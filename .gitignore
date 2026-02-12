@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build outputs
+dist/
+build/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Databases
+*.db
+*.sqlite3
+db_dump.txt
+schema_dump.txt
+
+# Logs
+*.log
+*_log.txt
+test_output.txt
+build_debug_log.txt
+otp_debug.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project specific
+build_error.log
+test_output_css.txt
+db_dump.txt
+schema_dump.txt
+verifiedhire.db
+frontend/dist/
+frontend/node_modules/
+backend/venv/
+backend/__pycache__/
+backend/verifiedhire.db
+backend/otp_debug.txt
+backend/db_dump.txt
